@@ -133,7 +133,6 @@ The figure below compares Grad-CAM and Occlusion Sensitivity visualizations acro
 
 Grad-CAM provides smoother, feature-level localization, while Occlusion Sensitivity highlights discrete regions whose removal significantly reduces prediction confidence.
 
-Both methods indicate that the model focuses on biologically meaningful tissue structures.
 
 ---
 
