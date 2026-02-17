@@ -31,9 +31,6 @@ A **patient-wise stratified split** was used to prevent data leakage and ensure 
 
 ---
 
-
----
-
 ## Methodology
 
 ### 1. Preprocessing
@@ -137,15 +134,6 @@ The figure below compares Grad-CAM and Occlusion Sensitivity visualizations acro
 Grad-CAM provides smoother, feature-level localization, while Occlusion Sensitivity highlights discrete regions whose removal significantly reduces prediction confidence.
 
 Both methods indicate that the model focuses on biologically meaningful tissue structures.
-
----
-
-## Key Contributions
-
-- Patient-wise data splitting to prevent data leakage
-- Two-stage transfer learning strategy
-- Comprehensive evaluation (Accuracy, ROC-AUC, PR-AUC, F1-score)
-- Application and comparison of two XAI methods
 
 ---
 
